@@ -1,0 +1,20 @@
+query ItemQuery($id: ID!) {
+  result: item(id: $id) {
+    id
+    title
+
+    image {
+      url
+    }
+
+    programSet {
+      id
+      path
+    }
+
+    audios {
+      url
+      downloadUrl
+    }
+  }
+}
